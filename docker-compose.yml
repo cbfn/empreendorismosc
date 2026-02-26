@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: empreendedorismo-db
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: empreendedorismo
+      POSTGRES_PASSWORD: empreendedorismo
+      POSTGRES_DB: empreendedorismo
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:
